@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Gabrielly Occhi</title>
+    <style>
+        :root {
+            --rosa-claro: #ffd6e0;
+            --rosa-medio: #ff9bb3;
+            --rosa-escuro: #ff6b8b;
+            --rosa-texto: #d6345c;
+            --branco: #ffffff;
+            --cinza: #f8f8f8;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--cinza);
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        header {
+            background: linear-gradient(135deg, var(--rosa-medio), var(--rosa-escuro));
+            color: var(--branco);
+            text-align: center;
+            padding: 4rem 0;
+        }
+        
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .subtitulo {
+            font-size: 1.5rem;
+            font-weight: 300;
+            margin-top: 0;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        
+        section {
+            padding: 4rem 0;
+        }
+        
+        .sobre-mim {
+            background-color: var(--branco);
+        }
+        
+        .habilidades {
+            background-color: var(--rosa-claro);
+        }
+        
+        .projetos {
+            background-color: var(--branco);
+        }
+        
+        h2 {
+            color: var(--rosa-texto);
+            text-align: center;
+            margin-bottom: 3rem;
+            font-size: 2.2rem;
+        }
+        
+        .habilidades-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .habilidade-item {
+            background-color: var(--branco);
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .habilidade-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .projetos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .projeto-card {
+            background-color: var(--rosa-claro);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .projeto-info {
+            padding: 1.5rem;
+        }
+        
+        .projeto-titulo {
+            color: var(--rosa-texto);
+            margin-top: 0;
+        }
+        
+        .btn {
+            display: inline-block;
+            background-color: var(--rosa-escuro);
+            color: var(--branco);
+            padding: 0.8rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            margin-top: 1rem;
+            transition: background-color 0.3s ease;
+        }
+        
+        .btn:hover {
+            background-color: var(--rosa-texto);
+        }
+        
+        footer {
+            background-color: var(--rosa-escuro);
+            color: var(--branco);
+            text-align: center;
+            padding: 2rem 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Gabrielly Occhi</h1>
+            <p class="subtitulo">Estudante,CLT e Cristã🩷 <p></p>
+        </div>
+    </header>
+    
+    <section class="sobre-mim">
+        <div class="container">
+            <h2>Sobre Mim</h2>
+            <p>Oooie, me chamo Gabrielly Occhi, e neste portifólio voce pode conhecer um pouquinhooo!!🩷 </p>
+            <p>Quando não estou trabalhando ou estudando eu assisto e me iludo com o verão que mudou minha vida nas horas vagas <p>
+        <div></div>
+    </section>
+    
+    <section class="habilidades">
+        <div class="container">
+            <h2>Habilidades</h2>
+            <div class="habilidades-grid">
+                <div class="habilidade-item">
+                    <h3>Extrovertida</h3>
+                </div>
+                <div class="habilidade-item">
+                    <h3>Positividade💕</h3>
+                </div>
+                <div class="habilidade-item">
+                    <h3>Igreja </h3>
+                </div>
+                <div class="habilidade-item">
+                    <h3>familia🌸 </h3>
+                </div>
+                <div class="habilidade-item">
+                     <h3>INDICAÇÕES </h3>
+                </div>
+                <div class="habilidade-item">
+                    <h3>Comprinhaass </h3>
+                </div>
+                <div class="habilidade-item">
+                    <h3>A importancia do estudo </h3>
+                 </div>
+                <div class="habilidade-item">
+                    <h3>Dia a Dia <h3></h3>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="projetos">
+        <div class="container">
+            <h2>Projetos Recentes</h2>
+            <div class="projetos-grid">
+                <div class="projeto-card">
+                    <div class="projeto-info">
+                        <h3 class="projeto-titulo"> LOOKS USADOS PARA CONGREGAR 🎀<h3></h3>
+                        <p>MODA E MODÉSTIA EM UM SÓ LUGAR <P></P>
+                        <a href="#" class="btn">Ver Projeto</a>
+                    </div>
+                </div>
+                <div class="projeto-card">
+                    <div class="projeto-info">
+                        <h3 class="projeto-titulo"> Página de rede social que criei no FIGMA <h3></h3>
+                        <p>UI/UX design para um aplicativo com coisas aesthetic <p></p>
+                        <a href="#" class="btn">Ver Projeto</a>
+                    </div>
+                </div>
+                <div class="projeto-card">
+                    <div class="projeto-info">
+                        <h3 class="projeto-titulo">Site Institucional</h3>
+                        <p>Desenvolvimento front-end de um site institucional.</p>
+                        <a href="#" class="btn">Ver Projeto</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Gabrielly Occhi. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
